@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>whatsapp-detect</title>
+<meta name="description" content="Explainable detection of phone-bearing WhatsApp contact paths in web pages.">
+<main>
+  <h1>whatsapp-detect</h1>
+  <p>Detect contact-ready WhatsApp paths in a page without treating a brand mention or share button as a chat route.</p>
+  <h2>Public URL shapes</h2>
+  <p>Supported examples include <code>https://wa.me/&lt;phone&gt;</code>, <code>https://api.whatsapp.com/send?phone=&lt;phone&gt;</code>, and <code>whatsapp://send?phone=&lt;phone&gt;</code>. A share URL with only <code>text=</code> is not counted.</p>
+  <h2>Run</h2>
+  <pre>pip install -e .[test]
+whatsapp-detect https://example.org</pre>
+</main></html>
